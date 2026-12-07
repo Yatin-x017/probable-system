@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>yats checkout</title><script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script></head><body><x-dc><helmet><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet"><style>body{margin:0}
+:root{--night:#0C1B3A;--deep:#1F56BD;--open:#4F93E8;--high:#8FD0FF;--mist:#E0ECFC;--sun:#FFD66B;--err:#D6403F;--fg:#0C1B3A;--soft:rgba(12,27,58,.62);--line:rgba(12,27,58,.12);--tint:rgba(255,255,255,.34);--field:rgba(255,255,255,.5);--bg:linear-gradient(180deg,#4A85E0 0%,#7DB0EE 45%,#CFE4FA 80%,#F5F9FF 100%)}
+:root[data-theme="dark"]{--fg:#F1F7FF;--soft:rgba(241,247,255,.7);--line:rgba(241,247,255,.16);--tint:rgba(10,18,40,.4);--field:rgba(255,255,255,.06);--bg:linear-gradient(180deg,#0C1B3A,#173F8F 70%,#1F56BD)}
+*{box-sizing:border-box}.co{position:relative;overflow:hidden;min-height:960px;font-family:Manrope,system-ui,sans-serif;color:var(--fg);background:var(--bg)}
+.cloud{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.55),transparent);pointer-events:none}
+.top{display:flex;align-items:center;gap:14px;width:min(720px,calc(100% - 32px));margin:24px auto 0;height:64px;padding:0 24px;border-radius:32px;background:rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.6);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);color:#fff;font-weight:800;font-size:22px;letter-spacing:-.04em}
+.top small{margin-left:auto;font-size:13px;font-weight:600;letter-spacing:0;opacity:.9}
+main{position:relative;max-width:1060px;margin:0 auto;padding:40px 16px 24px;text-align:center}
+h1{margin:0;font-size:clamp(48px,9vw,96px);font-weight:800;letter-spacing:-.05em;line-height:1;color:#fff}
+.script{font-family:Caveat,cursive;font-weight:600;font-size:clamp(34px,5vw,52px);color:#fff;margin:4px 0 28px;min-height:1.1em}
+.stage{display:flex;flex-wrap:wrap;gap:48px;align-items:center;justify-content:center}
+.scene{width:340px;height:214px;perspective:1000px;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{translate:0 -8px}}
+.card{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.25,1.2,.4,1)}
+.face{position:absolute;inset:0;border-radius:18px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;color:var(--cf);background:var(--cb);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3),0 24px 40px -16px rgba(0,40,100,.5);transition:background .5s}
+.back{transform:rotateY(180deg)}
+.water{position:absolute;left:-10%;right:-10%;bottom:-10%;height:46%;background:var(--cw);transition:height 1s,transform .4s;transform-origin:50% 100%}
+.water:before{content:"";position:absolute;left:0;right:0;top:-11px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12'%3E%3Cpath d='M0 12Q30 0 60 6T120 6V12z' fill='%238FD0FF' fill-opacity='.55'/%3E%3C/svg%3E") repeat-x;animation:wv 5s linear infinite}
+@keyframes wv{to{background-position-x:120px}}
+.sheen{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 45%,transparent 60%)}
+.ui{position:absolute;inset:0;padding:20px 22px;display:flex;flex-direction:column;text-align:left}
+.lg{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;letter-spacing:-.04em}
+.chip{width:42px;height:32px;border-radius:7px;margin-top:16px;background:linear-gradient(135deg,#F6E7B0,#D9B865 50%,#F3DE98);box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.num{margin-top:auto;font-size:21px;font-weight:600;letter-spacing:.06em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bt{display:flex;gap:22px;margin-top:12px;align-items:flex-end;font-size:14px;font-weight:600}.bt i{display:block;font-style:normal;font-size:9px;letter-spacing:.1em;text-transform:uppercase;opacity:.75;font-weight:600}.bt .br{margin-left:auto;font-style:italic;font-weight:800}
+.nm{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-transform:uppercase}
+.stripe{position:absolute;left:0;right:0;top:26px;height:42px;background:var(--night)}
+.cv{position:absolute;left:22px;right:22px;top:92px;display:flex;gap:10px}.cv b{flex:1;height:34px;border-radius:6px;background:repeating-linear-gradient(-45deg,#fff 0 6px,#E0ECFC 6px 12px)}.cv span{min-width:56px;height:34px;display:grid;place-items:center;background:#fff;color:var(--night);border-radius:6px;font-weight:800;font-style:italic;letter-spacing:.08em}
+.fine{position:absolute;left:22px;bottom:18px;font-size:10px;opacity:.75;margin:0}
+.panel{width:380px;max-width:100%;padding:24px;border-radius:28px;text-align:left;background:var(--tint);border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 22px 50px -24px rgba(12,27,58,.55)}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:18px}.hd small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}.hd b{font-size:15px}.amt{font-size:30px;font-weight:800;letter-spacing:-.04em}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.f{display:flex;flex-direction:column;gap:6px}.w{grid-column:1/-1}
+label{font-size:12px;font-weight:600;color:var(--soft)}
+.bx{position:relative;height:46px;border-radius:14px;background:var(--field);box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .2s}.bx:focus-within{box-shadow:inset 0 0 0 2px var(--open),0 0 0 4px rgba(79,147,232,.25)}.bx.bad{box-shadow:inset 0 0 0 1.5px var(--err)}
+input{all:unset;box-sizing:border-box;width:100%;height:100%;padding:0 14px;font:600 15px Manrope,sans-serif;color:var(--fg);font-variant-numeric:tabular-nums;caret-color:var(--deep)}input::placeholder{color:var(--soft);opacity:.7}
+.tag{position:absolute;right:12px;top:15px;font-size:11px;font-weight:800;font-style:italic;color:var(--soft)}
+.er{font-size:12px;color:var(--err);min-height:0;font-weight:600}
+.pay{position:relative;all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:100%;height:56px;margin:4px auto 0;border-radius:999px;overflow:hidden;cursor:pointer;font:800 16px Manrope,sans-serif;letter-spacing:-.01em;color:var(--fg);background:rgba(255,255,255,.55);box-shadow:inset 0 1px 1px #fff,inset 0 0 0 1px rgba(255,255,255,.7),0 8px 20px -10px rgba(12,27,58,.5);transition:width .5s cubic-bezier(.3,1.3,.5,1),background .4s,color .3s}
+.pay:focus-visible{outline:3px solid var(--open);outline-offset:3px}
+.pay i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(180deg,#7AB8F7,#1F56BD);transition:width 1.5s cubic-bezier(.2,.7,.3,1)}
+.pay span{position:relative}.pay svg{display:none;position:relative}
+.pay.go{color:#fff;cursor:default;background:rgba(12,27,58,.5);text-shadow:0 1px 2px rgba(12,27,58,.5)}.pay.go i{width:88%;background:linear-gradient(90deg,#4F93E8,#1F56BD)}.pay.ok{width:56px;color:#fff;background:var(--deep);box-shadow:0 0 0 6px rgba(79,147,232,.3),0 8px 20px -8px rgba(12,27,58,.6);animation:pop .5s}@keyframes pop{40%{transform:scale(1.12)}}.panel.done .f:not(:last-child){opacity:.45}.scene.paid .sheen{background:radial-gradient(circle at 50% 100%,rgba(255,214,107,.6),transparent 65%)}.pay.ok i{width:100%;transition:width .2s}.pay.ok span{display:none}.pay.ok svg{display:block}
+.ft{display:flex;gap:6px;justify-content:center;margin-top:12px;font-size:12px;color:var(--soft);font-weight:600}.ft.ok{color:var(--fg);font-weight:800}
+.bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:40px 0 8px}
+.bar button{all:unset;cursor:pointer;padding:10px 18px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.6);font:800 14px Manrope,sans-serif;color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.bar button:hover{background:rgba(255,255,255,.45)}.bar button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.note{max-width:620px;margin:16px auto 0;font-size:14px;line-height:1.5;color:#0C1B3A}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.scene{--cf:#fff;--cb:linear-gradient(135deg,#4F93E8,#1F56BD);--cw:rgba(143,208,255,.45);animation:none}.co .top{position:relative}.o{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0}.vg{position:absolute;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse 78% 72% at 50% 45%,transparent 52%,rgba(12,27,58,.18) 100%)}.co main,.co .top{position:relative;z-index:1}.panel,.top{-webkit-backdrop-filter:blur(40px) saturate(1.8);backdrop-filter:blur(40px) saturate(1.8)}.b1,.b2,.btn,a.b1,a.b2{text-decoration:none}</style></helmet>
+<div class="co"><i class="o" style="width:520px;height:520px;right:4%;top:380px;background:rgba(255,255,255,.55)"></i><i class="o" style="width:460px;height:460px;left:6%;top:900px;background:#8FD0FF;opacity:.7"></i><i class="o" style="width:420px;height:420px;right:10%;top:1300px;background:#FFD66B;opacity:.3"></i><i class="o" style="width:420px;height:420px;left:30%;top:-100px;background:#4F93E8;opacity:.3"></i><i class="vg"></i>
+<div class="cloud" style="left:-10vw;top:38vh;width:60vw;height:260px"></div><div class="cloud" style="right:-8vw;top:14vh;width:50vw;height:220px"></div>
+<div class="top"><svg width="34" height="32" viewBox="0 0 75 70" aria-hidden="true"><path d="M73.5 1L.8 32.7 28.6 40z" fill="#fff"></path><path d="M73.5 1L28.6 40l14.1 19.5z" fill="#E0ECFC"></path><path d="M28.6 40l8.1 28.5 6-9z" fill="#FFD66B"></path></svg>yats<small>secure checkout</small></div>
+<main><h1>pay yats</h1><div class="script">almost there</div>
+<div class="stage">
+<div class="scene" id="scene"><div class="card" id="card">
+<div class="face front" id="front"><div class="water" id="wt"></div><div class="sheen"></div><div class="ui"><div class="lg" id="lgo"><svg width="34" height="32" viewBox="0 0 75 70" aria-hidden="true"><path d="M73.5 1L.8 32.7 28.6 40z" fill="#fff"></path><path d="M73.5 1L28.6 40l14.1 19.5z" fill="#E0ECFC"></path><path d="M28.6 40l8.1 28.5 6-9z" fill="#FFD66B"></path></svg></div><span class="chip"></span><div class="num" id="cn">•••• •••• •••• ••••</div><div class="bt"><div><i>Card holder</i><span class="nm" id="cnm">Your name</span></div><div><i>Expires</i><span id="cex">MM/YY</span></div><span class="br" id="cbr"></span></div></div></div>
+<div class="face back"><div class="stripe"></div><div class="cv"><b></b><span id="ccv">•••</span></div><p class="fine">yats demo card · not a real payment card</p></div></div></div>
+<div class="panel"><div class="hd"><div><small>Pay to</small><b>yats · website deposit</b></div><div class="amt" id="am">₹ 25,000</div></div>
+<div id="f">
+<div class="f w"><label for="n">Card number</label><div class="bx" id="bn"><input id="n" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234"><span class="tag" id="tg"></span></div><span class="er" id="en"></span></div>
+<div class="f w"><label for="h">Name on card</label><div class="bx" id="bh"><input id="h" autocomplete="cc-name" placeholder="[name on card]"></div><span class="er" id="eh"></span></div>
+<div class="f"><label for="x">Expiry</label><div class="bx" id="bx"><input id="x" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY"></div><span class="er" id="ex"></span></div>
+<div class="f"><label for="c">CVC</label><div class="bx" id="bc"><input id="c" inputmode="numeric" autocomplete="cc-csc" placeholder="123"></div><span class="er" id="ec"></span></div>
+<div class="f w"><button class="pay" id="pb" type="button"><i></i><span id="pl">pay ₹ 25,000</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 12.5 4.2 4.2L18.5 7.8"></path></svg></button><span class="er" id="ed" role="alert" style="text-align:center"></span></div>
+</div><div class="ft" id="ft">encrypted · hosted card fields</div></div></div>
+</main>
+</div></x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":960}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script></body></html>

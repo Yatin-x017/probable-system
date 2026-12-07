@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <linearGradient id="bg-cc" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE9A3" />
+      <stop offset="48%" stop-color="#8FD0FF" />
+      <stop offset="100%" stop-color="#1F56BD" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg-cc)" />
+  <circle cx="150" cy="110" r="140" fill="#FFF7D6" fill-opacity="0.45" />
+
+  <!-- Cafe Site Mockup Card -->
+  <rect x="44" y="42" width="712" height="416" rx="22" fill="rgba(255,255,255,0.78)" stroke="rgba(255,255,255,0.92)" stroke-width="1.5" />
+  <text x="76" y="84" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#0C1B3A">crumb &amp; confetti</text>
+  <rect x="506" y="62" width="68" height="26" rx="13" fill="rgba(12,27,58,0.08)" />
+  <text x="540" y="79" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0C1B3A" text-anchor="middle">menu</text>
+  <rect x="586" y="62" width="142" height="26" rx="13" fill="#0C1B3A" />
+  <text x="657" y="79" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">reserve a table →</text>
+
+  <!-- Left Menu Preview -->
+  <rect x="76" y="116" width="330" height="310" rx="18" fill="#FFFDF7" stroke="rgba(12,27,58,0.12)" />
+  <text x="100" y="150" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#0C1B3A">morning bakes · mumbai</text>
+  <rect x="100" y="168" width="282" height="68" rx="12" fill="#FFF4CC" />
+  <circle cx="132" cy="202" r="18" fill="#FFD66B" />
+  <text x="164" y="198" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0C1B3A">Pistachio Croissant</text>
+  <text x="164" y="216" font-family="system-ui, sans-serif" font-size="11" fill="#33425f">Fresh batch at 9:00 AM</text>
+  <text x="366" y="206" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A" text-anchor="end">₹ 280</text>
+
+  <rect x="100" y="250" width="282" height="68" rx="12" fill="#EFF6FF" />
+  <circle cx="132" cy="284" r="18" fill="#8FD0FF" />
+  <text x="164" y="280" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0C1B3A">Cold Brew Tonic</text>
+  <text x="164" y="298" font-family="system-ui, sans-serif" font-size="11" fill="#33425f">Single estate Chikmagalur</text>
+  <text x="366" y="288" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A" text-anchor="end">₹ 240</text>
+
+  <rect x="100" y="332" width="282" height="68" rx="12" fill="#F8FAFC" />
+  <circle cx="132" cy="366" r="18" fill="#1F56BD" />
+  <text x="164" y="362" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0C1B3A">Custom Celebration Cake</text>
+  <text x="164" y="380" font-family="system-ui, sans-serif" font-size="11" fill="#33425f">48h pre-order online</text>
+  <text x="366" y="370" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#1F56BD" text-anchor="end">from ₹ 1,800</text>
+
+  <!-- Right Reservation Widget -->
+  <rect x="426" y="116" width="302" height="310" rx="18" fill="#0C1B3A" />
+  <text x="454" y="152" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#fff">book a table</text>
+  <text x="454" y="174" font-family="system-ui, sans-serif" font-size="12" fill="#8FD0FF">Pick party size &amp; open slot</text>
+
+  <rect x="454" y="198" width="76" height="34" rx="10" fill="#4F93E8" />
+  <text x="492" y="220" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2 guests</text>
+  <rect x="540" y="198" width="76" height="34" rx="10" fill="rgba(255,255,255,0.14)" />
+  <text x="578" y="220" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E0ECFC" text-anchor="middle">4 guests</text>
+  <rect x="626" y="198" width="76" height="34" rx="10" fill="rgba(255,255,255,0.14)" />
+  <text x="664" y="220" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E0ECFC" text-anchor="middle">6+</text>
+
+  <rect x="454" y="250" width="118" height="36" rx="10" fill="rgba(255,255,255,0.14)" />
+  <text x="513" y="273" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">5:30 PM</text>
+  <rect x="584" y="250" width="118" height="36" rx="10" fill="#FFD66B" />
+  <text x="643" y="273" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0C1B3A" text-anchor="middle">7:00 PM ✓</text>
+
+  <rect x="454" y="346" width="248" height="46" rx="14" fill="#fff" />
+  <text x="578" y="374" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A" text-anchor="middle">confirm booking · instant sms</text>
+</svg>

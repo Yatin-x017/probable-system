@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <linearGradient id="bg-yats" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E7BE0" />
+      <stop offset="55%" stop-color="#6DA7F2" />
+      <stop offset="100%" stop-color="#0C1B3A" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg-yats)" />
+  <circle cx="650" cy="110" r="140" fill="#FFFFFF" fill-opacity="0.22" />
+
+  <!-- Floating glass navbar pill -->
+  <rect x="90" y="42" width="620" height="54" rx="27" fill="rgba(255,255,255,0.46)" stroke="rgba(255,255,255,0.86)" stroke-width="1.5" />
+  <path d="M138 62l-24 10 9 3 15-13zm0 0l-15 13 5 6 10-19z" fill="#0C1B3A" />
+  <text x="150" y="75" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#0C1B3A">yats portal</text>
+  <rect x="470" y="54" width="96" height="30" rx="15" fill="rgba(255,255,255,0.82)" />
+  <text x="518" y="73" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0C1B3A" text-anchor="middle">progress</text>
+  <rect x="576" y="54" width="114" height="30" rx="15" fill="#0C1B3A" />
+  <text x="633" y="73" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">deliverables</text>
+
+  <!-- Main journey card -->
+  <rect x="90" y="118" width="620" height="340" rx="24" fill="rgba(255,255,255,0.84)" stroke="#fff" stroke-width="1.5" />
+  <text x="122" y="158" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0C1B3A">live milestone curve</text>
+  <rect x="576" y="138" width="102" height="28" rx="14" fill="#E0ECFC" />
+  <text x="627" y="156" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#1F56BD" text-anchor="middle">IN REVIEW</text>
+
+  <!-- Curve path -->
+  <path d="M140 258 C230 198, 300 264, 390 220 S 540 240, 650 202" stroke="#1F56BD" stroke-width="4" stroke-linecap="round" fill="none" />
+  <circle cx="140" cy="258" r="9" fill="#1F56BD" />
+  <circle cx="270" cy="226" r="9" fill="#1F56BD" />
+  <circle cx="400" cy="218" r="9" fill="#4F93E8" />
+  <circle cx="526" cy="228" r="11" fill="#FFD66B" stroke="#0C1B3A" stroke-width="2.5" />
+  <circle cx="650" cy="202" r="9" fill="#E0ECFC" stroke="#4F93E8" stroke-width="2" />
+
+  <!-- Bottom milestone cards -->
+  <rect x="122" y="308" width="174" height="118" rx="16" fill="#F4F8FF" stroke="#D2E2FA" />
+  <text x="140" y="338" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A">staging link</text>
+  <text x="140" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#33425f">Mobile + desktop QA</text>
+  <text x="140" y="402" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#1F56BD">ready to review →</text>
+
+  <rect x="313" y="308" width="174" height="118" rx="16" fill="#F4F8FF" stroke="#D2E2FA" />
+  <text x="331" y="338" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A">brand bundle</text>
+  <text x="331" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#33425f">SVG logo, palette, fonts</text>
+  <text x="331" y="402" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#1F56BD">approved ✓</text>
+
+  <rect x="504" y="308" width="174" height="118" rx="16" fill="#0C1B3A" />
+  <text x="522" y="338" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#fff">launch checklist</text>
+  <text x="522" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#8FD0FF">Domain, SSL, sitemap</text>
+  <text x="522" y="402" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FFD66B">scheduled next</text>
+</svg>

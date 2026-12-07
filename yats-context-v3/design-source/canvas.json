@@ -1,0 +1,459 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-25T05:39:59Z"
+ },
+ "title": "yats journey render board",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1100,
+   "title": "journey map"
+  },
+  "Public.dc.html": {
+   "x": 0,
+   "y": 1500,
+   "w": 1440,
+   "h": 1850,
+   "title": "public site, state map"
+  },
+  "BuiltHome.dc.html": {
+   "x": 1520,
+   "y": 1500,
+   "w": 1440,
+   "h": 2169,
+   "title": "home",
+   "expand": "fill"
+  },
+  "BuiltWork.dc.html": {
+   "x": 3040,
+   "y": 1500,
+   "w": 1440,
+   "h": 1683,
+   "title": "work",
+   "expand": "fill"
+  },
+  "WorkDetail.dc.html": {
+   "x": 4560,
+   "y": 1500,
+   "w": 1440,
+   "h": 1750,
+   "title": "work detail",
+   "expand": "fill"
+  },
+  "BuiltServices.dc.html": {
+   "x": 0,
+   "y": 3789,
+   "w": 1440,
+   "h": 1244,
+   "title": "services",
+   "expand": "fill"
+  },
+  "BuiltAbout.dc.html": {
+   "x": 1520,
+   "y": 3789,
+   "w": 1440,
+   "h": 2504,
+   "title": "about",
+   "expand": "fill"
+  },
+  "Contact.dc.html": {
+   "x": 3040,
+   "y": 3789,
+   "w": 1440,
+   "h": 1050,
+   "title": "contact",
+   "expand": "fill"
+  },
+  "Privacy.dc.html": {
+   "x": 4560,
+   "y": 3789,
+   "w": 1440,
+   "h": 1300,
+   "title": "privacy",
+   "expand": "fill"
+  },
+  "Terms.dc.html": {
+   "x": 0,
+   "y": 6413,
+   "w": 1440,
+   "h": 1300,
+   "title": "terms",
+   "expand": "fill"
+  },
+  "Convert.dc.html": {
+   "x": 0,
+   "y": 8113,
+   "w": 1440,
+   "h": 2250,
+   "title": "convert, state map"
+  },
+  "BuiltStart.dc.html": {
+   "x": 1520,
+   "y": 8113,
+   "w": 1440,
+   "h": 1312,
+   "title": "start",
+   "expand": "fill"
+  },
+  "StartSent.dc.html": {
+   "x": 3040,
+   "y": 8113,
+   "w": 1440,
+   "h": 920,
+   "title": "start, sent",
+   "expand": "fill"
+  },
+  "StartFailed.dc.html": {
+   "x": 4560,
+   "y": 8113,
+   "w": 1440,
+   "h": 960,
+   "title": "start, send failed",
+   "expand": "fill"
+  },
+  "Quote.dc.html": {
+   "x": 0,
+   "y": 10483,
+   "w": 1440,
+   "h": 980,
+   "title": "quote, review",
+   "expand": "fill"
+  },
+  "QuoteExpired.dc.html": {
+   "x": 1520,
+   "y": 10483,
+   "w": 1440,
+   "h": 920,
+   "title": "quote, expired",
+   "expand": "fill"
+  },
+  "BuiltCheckout.dc.html": {
+   "x": 3040,
+   "y": 10483,
+   "w": 1440,
+   "h": 960,
+   "title": "checkout",
+   "expand": "fill"
+  },
+  "CheckoutDeclined.dc.html": {
+   "x": 4560,
+   "y": 10483,
+   "w": 1440,
+   "h": 960,
+   "title": "checkout, declined",
+   "expand": "fill"
+  },
+  "CheckoutTimeout.dc.html": {
+   "x": 0,
+   "y": 11583,
+   "w": 1440,
+   "h": 960,
+   "title": "checkout, timed out",
+   "expand": "fill"
+  },
+  "BuiltThanks.dc.html": {
+   "x": 1520,
+   "y": 11583,
+   "w": 1440,
+   "h": 1177,
+   "title": "thanks",
+   "expand": "fill"
+  },
+  "ClientLogin.dc.html": {
+   "x": 0,
+   "y": 13160,
+   "w": 1440,
+   "h": 900,
+   "title": "client login",
+   "expand": "fill"
+  },
+  "ClientLoginSent.dc.html": {
+   "x": 1520,
+   "y": 13160,
+   "w": 1440,
+   "h": 900,
+   "title": "client login, link sent",
+   "expand": "fill"
+  },
+  "ClientProgress.dc.html": {
+   "x": 3040,
+   "y": 13160,
+   "w": 1440,
+   "h": 1750,
+   "title": "client: project progress",
+   "expand": "fill"
+  },
+  "ClientDeliverables.dc.html": {
+   "x": 4560,
+   "y": 13160,
+   "w": 1440,
+   "h": 1500,
+   "title": "client: what you get",
+   "expand": "fill"
+  },
+  "Studio.dc.html": {
+   "x": 0,
+   "y": 15310,
+   "w": 1440,
+   "h": 1850,
+   "title": "studio, state map"
+  },
+  "Login.dc.html": {
+   "x": 1520,
+   "y": 15310,
+   "w": 1440,
+   "h": 900,
+   "title": "studio login (owner)",
+   "expand": "fill"
+  },
+  "LoginError.dc.html": {
+   "x": 3040,
+   "y": 15310,
+   "w": 1440,
+   "h": 900,
+   "title": "studio login, wrong password",
+   "expand": "fill"
+  },
+  "BuiltMain.dc.html": {
+   "x": 4560,
+   "y": 15310,
+   "w": 1440,
+   "h": 1500,
+   "title": "crm",
+   "expand": "fill"
+  },
+  "BuiltAms.dc.html": {
+   "x": 0,
+   "y": 17280,
+   "w": 1440,
+   "h": 1420,
+   "title": "ams",
+   "expand": "fill"
+  },
+  "BuiltAdmin.dc.html": {
+   "x": 1520,
+   "y": 17280,
+   "w": 1440,
+   "h": 1500,
+   "title": "admin",
+   "expand": "fill"
+  },
+  "Cms.dc.html": {
+   "x": 3040,
+   "y": 17280,
+   "w": 1440,
+   "h": 1221,
+   "title": "cms",
+   "expand": "fill"
+  },
+  "ColdMail.dc.html": {
+   "x": 4560,
+   "y": 17280,
+   "w": 1440,
+   "h": 1250,
+   "title": "cold mail",
+   "expand": "fill"
+  },
+  "Revenue.dc.html": {
+   "x": 0,
+   "y": 18900,
+   "w": 1440,
+   "h": 1250,
+   "title": "revenue tracker",
+   "expand": "fill"
+  },
+  "FollowUps.dc.html": {
+   "x": 1520,
+   "y": 18900,
+   "w": 1440,
+   "h": 1150,
+   "title": "follow-up manager",
+   "expand": "fill"
+  },
+  "Goals.dc.html": {
+   "x": 3040,
+   "y": 18900,
+   "w": 1440,
+   "h": 1850,
+   "title": "goals",
+   "expand": "fill"
+  },
+  "BuiltMainM.dc.html": {
+   "x": 0,
+   "y": 21150,
+   "w": 390,
+   "h": 1900,
+   "title": "crm mobile",
+   "expand": "fill"
+  },
+  "BuiltAmsM.dc.html": {
+   "x": 470,
+   "y": 21150,
+   "w": 390,
+   "h": 1900,
+   "title": "ams mobile",
+   "expand": "fill"
+  },
+  "BuiltAdminM.dc.html": {
+   "x": 940,
+   "y": 21150,
+   "w": 390,
+   "h": 1900,
+   "title": "admin mobile",
+   "expand": "fill"
+  },
+  "Errors.dc.html": {
+   "x": 0,
+   "y": 23450,
+   "w": 1440,
+   "h": 1850,
+   "title": "errors, state map"
+  },
+  "E404.dc.html": {
+   "x": 1520,
+   "y": 23450,
+   "w": 1440,
+   "h": 900,
+   "title": "error 404",
+   "expand": "fill"
+  },
+  "E500.dc.html": {
+   "x": 3040,
+   "y": 23450,
+   "w": 1440,
+   "h": 900,
+   "title": "error 500",
+   "expand": "fill"
+  },
+  "E502.dc.html": {
+   "x": 4560,
+   "y": 23450,
+   "w": 1440,
+   "h": 1000,
+   "title": "error 502",
+   "expand": "fill"
+  },
+  "E503.dc.html": {
+   "x": 0,
+   "y": 25420,
+   "w": 1440,
+   "h": 900,
+   "title": "error 503, maintenance",
+   "expand": "fill"
+  },
+  "EOffline.dc.html": {
+   "x": 1520,
+   "y": 25420,
+   "w": 1440,
+   "h": 900,
+   "title": "offline",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Public.dc.html",
+  "BuiltHome.dc.html",
+  "BuiltWork.dc.html",
+  "WorkDetail.dc.html",
+  "BuiltServices.dc.html",
+  "BuiltAbout.dc.html",
+  "Contact.dc.html",
+  "Privacy.dc.html",
+  "Terms.dc.html",
+  "Convert.dc.html",
+  "BuiltStart.dc.html",
+  "StartSent.dc.html",
+  "StartFailed.dc.html",
+  "Quote.dc.html",
+  "QuoteExpired.dc.html",
+  "BuiltCheckout.dc.html",
+  "CheckoutDeclined.dc.html",
+  "CheckoutTimeout.dc.html",
+  "BuiltThanks.dc.html",
+  "ClientLogin.dc.html",
+  "ClientLoginSent.dc.html",
+  "ClientProgress.dc.html",
+  "ClientDeliverables.dc.html",
+  "Studio.dc.html",
+  "Login.dc.html",
+  "LoginError.dc.html",
+  "BuiltMain.dc.html",
+  "BuiltAms.dc.html",
+  "BuiltAdmin.dc.html",
+  "Cms.dc.html",
+  "ColdMail.dc.html",
+  "Revenue.dc.html",
+  "FollowUps.dc.html",
+  "Goals.dc.html",
+  "BuiltMainM.dc.html",
+  "BuiltAmsM.dc.html",
+  "BuiltAdminM.dc.html",
+  "Errors.dc.html",
+  "E404.dc.html",
+  "E500.dc.html",
+  "E502.dc.html",
+  "E503.dc.html",
+  "EOffline.dc.html"
+ ],
+ "notes": {
+  "s0": {
+   "x": 0,
+   "y": -260,
+   "text": "journey map",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "s1": {
+   "x": 0,
+   "y": 1240,
+   "text": "public site",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "s2": {
+   "x": 0,
+   "y": 7853,
+   "text": "convert: brief, quote, pay",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "s3": {
+   "x": 0,
+   "y": 12900,
+   "text": "client portal",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "s4": {
+   "x": 0,
+   "y": 15050,
+   "text": "studio: crm, ams, admin and tools",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "s5": {
+   "x": 0,
+   "y": 20890,
+   "text": "studio on mobile",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "s6": {
+   "x": 0,
+   "y": 23190,
+   "text": "errors and offline",
+   "kind": "title1",
+   "maxW": 6000
+  }
+ },
+ "designSystems": []
+}

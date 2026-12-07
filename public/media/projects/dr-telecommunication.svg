@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <linearGradient id="bg-dr" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F56BD" />
+      <stop offset="55%" stop-color="#4F93E8" />
+      <stop offset="100%" stop-color="#0C1B3A" />
+    </linearGradient>
+    <linearGradient id="glass-dr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.34)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.12)" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg-dr)" />
+  <circle cx="680" cy="80" r="140" fill="#8FD0FF" fill-opacity="0.22" />
+  <circle cx="110" cy="420" r="130" fill="#FFD66B" fill-opacity="0.16" />
+
+  <!-- Outer app frame -->
+  <rect x="44" y="42" width="712" height="416" rx="22" fill="url(#glass-dr)" stroke="rgba(255,255,255,0.68)" stroke-width="1.5" />
+  <!-- Top bar -->
+  <circle cx="76" cy="72" r="6" fill="#FFD66B" />
+  <circle cx="96" cy="72" r="6" fill="rgba(255,255,255,0.6)" />
+  <circle cx="116" cy="72" r="6" fill="rgba(255,255,255,0.35)" />
+  <rect x="148" y="62" width="220" height="20" rx="10" fill="rgba(255,255,255,0.22)" />
+  <rect x="616" y="60" width="112" height="24" rx="12" fill="#0C1B3A" stroke="rgba(255,255,255,0.7)" stroke-width="1" />
+  <text x="672" y="76" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">NEW BILL +</text>
+
+  <!-- Left IMEI inventory panel -->
+  <rect x="68" y="106" width="420" height="322" rx="16" fill="rgba(255,255,255,0.88)" />
+  <text x="90" y="138" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#0C1B3A">stock &amp; imei lookup</text>
+  <rect x="90" y="152" width="376" height="34" rx="10" fill="#E0ECFC" />
+  <text x="106" y="173" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#33425f">scan barcode or search model · imei...</text>
+
+  <!-- Inventory rows -->
+  <rect x="90" y="202" width="376" height="58" rx="12" fill="#F4F8FF" stroke="#D2E2FA" stroke-width="1" />
+  <rect x="104" y="216" width="32" height="32" rx="8" fill="#1F56BD" />
+  <text x="150" y="229" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0C1B3A">Galaxy A55 5G · 256GB</text>
+  <text x="150" y="246" font-family="monospace" font-size="11" fill="#4F93E8">IMEI 359201448902117 · In stock (4)</text>
+  <text x="450" y="236" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A" text-anchor="end">₹ 38,999</text>
+
+  <rect x="90" y="272" width="376" height="58" rx="12" fill="#F4F8FF" stroke="#D2E2FA" stroke-width="1" />
+  <rect x="104" y="286" width="32" height="32" rx="8" fill="#4F93E8" />
+  <text x="150" y="299" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0C1B3A">Redmi Note 13 Pro</text>
+  <text x="150" y="316" font-family="monospace" font-size="11" fill="#4F93E8">IMEI 867410293847512 · In stock (7)</text>
+  <text x="450" y="306" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A" text-anchor="end">₹ 24,499</text>
+
+  <rect x="90" y="342" width="376" height="58" rx="12" fill="#FFFBEB" stroke="#FFD66B" stroke-width="1.2" />
+  <rect x="104" y="356" width="32" height="32" rx="8" fill="#FFD66B" />
+  <text x="150" y="369" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0C1B3A">Type-C 45W Adapter + Cable</text>
+  <text x="150" y="386" font-family="monospace" font-size="11" fill="#7c5b00">SKU ACC-45W · Low stock alert (2 left)</text>
+  <text x="450" y="376" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0C1B3A" text-anchor="end">₹ 1,499</text>
+
+  <!-- Right POS invoice summary -->
+  <rect x="506" y="106" width="222" height="322" rx="16" fill="#0C1B3A" />
+  <text x="528" y="138" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#fff">counter bill #1042</text>
+  <rect x="528" y="156" width="178" height="1" fill="rgba(255,255,255,0.16)" />
+  <text x="528" y="182" font-family="system-ui, sans-serif" font-size="12" fill="#8FD0FF">1 × Galaxy A55 5G</text>
+  <text x="706" y="182" font-family="system-ui, sans-serif" font-size="12" fill="#fff" text-anchor="end">38,999</text>
+  <text x="528" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#8FD0FF">1 × Tempered Glass</text>
+  <text x="706" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#fff" text-anchor="end">499</text>
+  <text x="528" y="232" font-family="system-ui, sans-serif" font-size="12" fill="#8FD0FF">GST (18% incl.)</text>
+  <text x="706" y="232" font-family="system-ui, sans-serif" font-size="12" fill="#fff" text-anchor="end">✓</text>
+  <rect x="528" y="266" width="178" height="1" fill="rgba(255,255,255,0.2)" />
+  <text x="528" y="294" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E0ECFC">total due</text>
+  <text x="528" y="326" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#FFD66B">₹ 39,498</text>
+  <rect x="528" y="362" width="178" height="42" rx="12" fill="#4F93E8" />
+  <text x="617" y="388" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">print gst invoice →</text>
+</svg>

@@ -1,0 +1,63 @@
+YATS: FULL PROJECT CONTEXT (VERSION 2)
+
+Paste this file (or the zip) into a new chat to continue the work. Version 2 includes everything from version 1 (kept in previous-context/CONTEXT-v1.md) plus the CRM, AMS and admin renders, the frosted glass restyle, the missing site pages, mobile screens and the full user journey canvas.
+
+WHAT THIS IS
+Brand, payment interface, website renders and studio software renders for yats, a freelance web and brand design practice for small businesses. Owner: Yatin (student and freelance web developer, India). Goal: a portfolio site plus the studio system behind it (CRM, account management, admin), with renders first and code later. Aakash Mehra's site (screenshots in source-uploads/references/) was used only as a layout and feel reference: floating pill nav, sky hero, glass tiles, script accent, section order. None of his clients, quotes or photos were copied.
+
+BRAND RULES (from the paper-plane logo sheets, unchanged)
+Logo: paper plane plus lowercase "yats" wordmark. Variants: primary, stacked, app icon, reversed, one colour, on the sky (keel turns gold). Clear space x on every side; under 20 px use the solid version.
+Colours: Night #0C1B3A, Deep sky #1F56BD, Open sky #4F93E8, High sky #8FD0FF, Mist #E0ECFC, Sun #FFD66B (one accent per layout). Brand book sky gradient #7AB8F7 to #1F56BD.
+Type: Manrope (400, 600, 800). Names and headings lowercase, tracked -4%. Body in sentence case. Never more than two weights in one block. Caveat 600 for one script line per page.
+Plane SVG (viewBox 0 0 75 70): light #8FD0FF M73.5 1L.8 32.7 28.6 40z, mid #4F93E8 M73.5 1L28.6 40l14.1 19.5z, dark #1F56BD M28.6 40l8.1 28.5 6-9z. Traced from the PNG; swap in the master file if you have one.
+Radii: pill 34, card 24 (app cards now 32), tile 20, button 14.
+
+FROSTED GLASS SYSTEM (new in version 2, applied to every page)
+Page background: full-height sky gradient, lightened in the last round: #4A85E0 at top, #6FA6EE, #A9D1F7, #CFE4FA at bottom (originally #2C68D2, #4F8FE6, #8FC0F2, #B9D7F5; the original hero gradient in the brand book is unchanged).
+Glass surface: fill linear-gradient(160deg, rgba(255,255,255,.62), rgba(255,255,255,.34)), border 1px rgba(255,255,255,.65), backdrop blur 40px with saturate 1.8, inset top highlight rgba(255,255,255,.85), shadow 0 12px 40px rgba(20,60,140,.18). Sidebars and nav use a lighter fill (about .34).
+Depth behind the glass: four blurred colour orbs (white, high sky, open sky at low opacity, one faint sun glow), blur 70px, plus decorative white rings. Edge vignette: radial navy fade, now rgba(12,27,58,.18) at the edges (was .4, judged too dark).
+Solid on purpose: primary buttons (night, 2 px white edge), status chips for owner, now, paid, and the sun yellow accent for due or overdue items.
+Active nav item: glossy white drop with inset blue glow, same as the liquid navbar.
+Charts (inline SVG, no libraries): area chart with deep sky line and gradient fill and a sun end dot, rounded bar chart with the last bar in deep sky, donut with rounded segments, sparklines inside stat tiles, funnel bars, progress ring. All chart shapes are sample data and labelled as such.
+
+PAGE MAP AND USER JOURNEY (journey-canvas/, one design canvas, 13 artboards)
+Row 1, browse (1440 px wide pages):
+1 Home.dc.html (from the original render, restyled)
+2 Work.dc.html (original, restyled)
+3 Services.dc.html (new: websites, brand identity, business tools, monthly care, price chips)
+4 About.dc.html (original, restyled; contact call to action)
+Row 2, convert:
+5 Start.dc.html (new: project brief form, what happens next)
+6 Checkout.dc.html (static render of the checkout empty state, INR 25,000 website deposit)
+7 Thanks.dc.html (new: deposit received, receipt, next steps)
+Row 3, studio side (desktop):
+8 Main.dc.html is the CRM (stats with sparklines, leads chart, lead sources donut, kanban pipeline, follow-ups)
+9 Ams.dc.html is the AMS (stats, revenue bars, billing donut, client accounts table, selected account with progress ring, milestones, invoices)
+10 Admin.dc.html is the admin panel (module status tiles, site visits chart, cold mail sent vs replied bars, content table, users and roles, activity)
+Row 4, mobile (390 px wide): MainM, AmsM, AdminM. Glass top bar, floating glass tab bar (crm, ams, admin, more), graphs first, stacked cards, no wide tables.
+Canvas positions: row 1 y=0 at x 0, 1520, 3040, 4560; row 2 y=2320 at x 0, 1520, 3040; row 3 y=4060 at x 0, 1520, 3040; row 4 y=5980 at x 0, 470, 940. canvas.json holds titles, sizes and the four row title notes.
+The journey in words: a visitor lands on home, browses work and services, reads about, sends a brief, accepts the quote and pays the deposit, sees the confirmation. On the studio side the brief lands as a lead in the CRM, becomes a client account in the AMS, and the admin panel runs content, cold mail, revenue and follow-ups.
+
+WHAT IS IN THE ZIP
+journey-canvas/: the 13 .dc.html artboards and canvas.json (source of truth), plus scripts/ (Python generators for the CRM, AMS, admin, mobile and site-page restyle; the .dc.html files are what to edit, the scripts are layered patches kept for reference). The artboards load ./support.js, which the design canvas supplies; it is not in the zip.
+brand-book/: 13-slide deck source (deck.json, deck.css, slides/*.html): cover, idea, voice, logo, variations, logo misuse, colour, type, glass and shape, components, space and motion, tokens, in use.
+checkout/: yats-checkout.html (self-contained interactive checkout: CSS water, card formatting, brand detection, Luhn and expiry checks, CVC flip, processing and paid states, dusk toggle) and yats-liquid-checkout-patch.md (eight edits that recolour the user's Nimbus Tidepool Liquid Checkout component with the yats palette).
+website-renders/: the original three page renders (Main, Work, About) and canvas.json from version 1, kept untouched for reference.
+navbar/: yats-liquid-navbar-patch.md (seven edits that recolour the user's Waterline Liquid Navbar component).
+source-uploads/: original logo-direction zip, original Skyfolio renders project zip, reference screenshots and the Liquid Glass Navbar screen recording.
+previous-context/CONTEXT-v1.md: the version 1 context file, unchanged.
+
+DECISIONS AND ASSUMPTIONS
+AMS was read as account management system (client accounts, projects, milestones, invoices). Revisit if it meant something else.
+Sample clients in the renders are the real projects DR Telecommunication, Bharat Money Book and Crumb and Confetti; everything else, all figures, dates and prices are [bracketed] placeholders.
+No invented statistics: charts are sample shapes and say so. Renders first, no application code yet.
+Checkout on the canvas is static because the canvas cannot run the card animation or states; the interactive version is checkout/yats-checkout.html. Payment hooks: window.yatsPay(details) on the page and onPay on the component are the only processor hooks. Use hosted card fields rather than raw card numbers on your own server.
+Styling feedback history: first pass was too blocky and not glassy enough, then more blur and a vignette were asked for, mobile needed graphs, then the blues were lightened.
+
+OPEN ITEMS
+Mobile versions of the public site pages (home, work, services, about, start, thanks).
+Studio screens still only in the sidebar: CMS, cold mail, revenue tracker, follow-up manager.
+Full pages using the complete original Liquid Checkout and Liquid Navbar component code with the patches applied (the component sources were pasted into chat and not saved; re-paste to apply).
+Not yet designed: hobbies and apps sections, business cards, social avatars, email signature, photography direction.
+Docs still wanted: MVP, PRD and TRD for the portfolio plus studio system.
+Real data wiring for the charts, lead capture from the brief form into the CRM, and the checkout hook into the AMS invoices.
