@@ -1,95 +1,48 @@
-# React + TypeScript + Vite
+# yats frontend
 
-## CMS & Analytics setup (read this first)
-site is ready at domain
-This project now has a full CMS and Vercel Analytics wired in:
+Freelance web & brand design portfolio, conversion flow, client portal, and studio workspace built with Next.js App Router, TypeScript, and Tailwind CSS v4.
 
-1. **Run the SQL migration.** Open your Supabase project → SQL Editor → paste the contents of
-   `supabase/migrations/0001_site_content.sql` → Run. This creates the `site_content` table
-   (with public-read / admin-write policies) and the `site-content` storage bucket used for
-   uploaded images.
-2. **Install dependencies.** `npm install` (this pulls in `@vercel/analytics`, added to
-   `package.json`).
-3. **Edit content.** Log into `/admin/login`, then go to `/admin/content`. Every section — Home
-   hero, About page (bio, portrait, skills, experience), Site Settings (site name, footer,
-   social links), and Contact — is editable there, including images. Nothing on those pages is
-   hardcoded anymore; if a section has never been saved, the site falls back to sensible
-   placeholder copy so it never renders blank.
-4. **Deploy to Vercel.** The `<Analytics />` component from `@vercel/analytics/react` is already
-   mounted in `App.tsx`. Once you deploy and enable Analytics for the project in the Vercel
-   dashboard (Project → Analytics tab), real visitor data will start flowing in — it's a separate
-   dashboard from `/admin`, not merged into the demo charts there.
+## Run locally
 
-
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Open `http://127.0.0.1:3000`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Scripts
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- `npm run dev` — start Next.js development server
+- `npm run build` — build production bundle
+- `npm run lint` — run ESLint
+- `npm run check:design` — run headless Chrome design checks & capture core screenshots
+- `npm run qa` — verify all registry routes and states at 1440px and 390px and capture screenshots to `qa/screens/`
+
+## Registry & preview routes
+
+- `lib/page-registry.ts` is the single source of truth for every page and state (`public`, `convert`, `client`, `studio`, `system`).
+- Visit `/studio/admin#pages-and-states` to filter, search, open, or preview any page or forced state.
+- Preview chrome lives at `/preview/[id]` (owner-only in production, `noindex`).
+
+## Folder structure
+
+- `app/(public)/` — public portfolio, services, care plans, about, contact, legal, and system error pages
+- `app/(convert)/` — project brief (`/start`), quote (`/quote/[ref]`), checkout (`/checkout/[ref]`, `/secure`), receipt (`/receipt/[ref]`), and confirmation (`/thanks`)
+- `app/(client)/` — client portal login, link sent, project progress, and deliverables
+- `app/(studio)/` — studio login, CRM, AMS, Admin, CMS, Cold Mail, Revenue, Follow-ups, Goals, and preview routes
+- `components/` — shared UI primitives, site chrome, studio charts, and interactive views
+- `lib/` — typed mock data, page registry, auth stub, payment stub, and forced-state helper
+- `scripts/qa.mjs` — automated headless Chrome QA & screenshot runner
+
+## Deployment
+
+1. Copy `.env.example` to `.env.local` for local overrides, or set environment variables in your hosting dashboard (never commit real secrets).
+2. Run a production build:
+
+```bash
+npm install
+npm run build
 ```
+
+3. Deploy to **Cloudflare** (Next.js App Router via OpenNext / Cloudflare Workers) or **Vercel** (output `.next`), and attach the custom domain `yatinsharma.is-a.dev` via `is-a-dev/register` once the production host target is verified.
